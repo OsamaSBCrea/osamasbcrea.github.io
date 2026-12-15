@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    rect { fill: #15171a; }
+    text { fill: #f7f6f2; }
+    circle { fill: #5fd4bd; }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #eceef0; }
+      text { fill: #0c0e11; }
+      circle { fill: #0f766e; }
+    }
+  </style>
+  <rect width="64" height="64" rx="16"/>
+  <text x="30" y="41" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-1">OA</text>
+  <circle cx="51" cy="40" r="3.2"/>
+</svg>

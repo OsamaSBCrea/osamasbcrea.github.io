@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<!-- data-default-lens picks the view for links without ?as=...: "engineer" or "researcher". -->
+<html lang="en" data-default-lens="researcher">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Osama Alfakhouri &middot; Software Engineer</title>
+  <meta name="description" content="Osama Alfakhouri is an infrastructure software engineer at RelationalAI and an M.Sc. student at Birzeit University. Curious enough to ask, careful enough to design, stubborn enough to ship.">
+  <meta name="author" content="Osama Alfakhouri">
+  <meta name="theme-color" content="#f7f6f2">
+  <link rel="canonical" href="https://osama.alfakhouri.me/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Osama Alfakhouri">
+  <meta property="og:description" content="Curious enough to ask. Careful enough to design. Stubborn enough to ship.">
+  <meta property="og:url" content="https://osama.alfakhouri.me/">
+  <meta property="og:image" content="https://osama.alfakhouri.me/assets/img/og.jpg">
+  <meta name="twitter:card" content="summary">
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var theme = null;
+      try { theme = localStorage.getItem("theme"); } catch (e) {}
+      if (theme !== "light" && theme !== "dark") {
+        theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      root.dataset.theme = theme;
+      var lens = new URLSearchParams(window.location.search).get("as");
+      if (lens !== "engineer" && lens !== "researcher") lens = root.dataset.defaultLens;
+      root.dataset.lens = lens;
+      root.classList.add("js");
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Geist+Mono:wght@400..600&display=swap">
+  <link rel="preload" href="assets/fonts/lmroman17-regular.otf" as="font" type="font/otf" crossorigin>
+  <link rel="preload" href="assets/fonts/lmroman12-italic.otf" as="font" type="font/otf" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="module" src="assets/js/main.js"></script>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Osama Alfakhouri",
+      "url": "https://osama.alfakhouri.me/",
+      "image": "https://osama.alfakhouri.me/assets/img/og.jpg",
+      "jobTitle": "Software Engineer",
+      "worksFor": { "@type": "Organization", "name": "RelationalAI" },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Birzeit University" },
+      "sameAs": ["https://github.com/OsamaSBCrea", "https://www.linkedin.com/in/osama-alfakhouri/"]
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
+
+  <svg width="0" height="0" class="sprite" aria-hidden="true">
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13Zm1.78 13.02H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7M12 19V5"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-swap" viewBox="0 0 24 24"><path d="m16 3 4 4-4 4M20 7H4M8 21l-4-4 4-4M4 17h16"/></symbol>
+  </svg>
+
+  <header class="nav" data-nav>
+    <div class="container nav__inner">
+      <a class="brand" href="#top" aria-label="Osama Alfakhouri, back to top">
+        <span class="brand__mark" aria-hidden="true">OA</span>
+        <span class="brand__name">Osama Alfakhouri</span>
+      </a>
+      <nav class="nav__links" aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
+        <a href="#views">Views</a>
+        <a href="#education">Education</a>
+        <a href="#honors" data-for="researcher">Honors</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="lens-chip" type="button" data-lens-toggle data-lens-announce>
+          <span class="lens-chip__as">as</span>
+          <span class="lens-word" data-lens-label>Engineer</span>
+          <svg class="icon"><use href="#i-swap"/></svg>
+        </button>
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Switch theme">
+          <svg class="icon theme-toggle__sun"><use href="#i-sun"/></svg>
+          <svg class="icon theme-toggle__moon"><use href="#i-moon"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="opening" id="top" aria-label="Opening" data-opening>
+      <div class="opening__light" aria-hidden="true"></div>
+      <svg class="venn" viewBox="20 20 360 345" aria-hidden="true">
+        <circle class="venn__circle" cx="200" cy="140" r="110" pathLength="1"/>
+        <circle class="venn__circle" cx="140" cy="244" r="110" pathLength="1"/>
+        <circle class="venn__circle" cx="260" cy="244" r="110" pathLength="1"/>
+        <circle cx="200" cy="209" r="1" fill="none" data-venn-center/>
+        <text class="venn__label" x="200" y="82">RESEARCH</text>
+        <text class="venn__label" x="104" y="296">DESIGN</text>
+        <text class="venn__label" x="296" y="296">EXECUTION</text>
+      </svg>
+      <div class="container">
+        <figure class="quote">
+          <blockquote class="quote__text">
+            <p>
+              <span class="quote__dim"><span class="w" style="--w:0">Curious</span> <span class="w" style="--w:1">enough</span> <span class="w" style="--w:2">to</span> <span class="w" style="--w:3">ask.</span></span>
+              <span class="quote__mid"><span class="w" style="--w:5">Careful</span> <span class="w" style="--w:6">enough</span> <span class="w" style="--w:7">to</span> <span class="w" style="--w:8">design.</span></span>
+              <span class="quote__lit"><span class="w" style="--w:10">Stubborn</span> <span class="w" style="--w:11">enough</span> <span class="w" style="--w:12">to</span> <em class="w quote__word" style="--w:13">ship.</em></span>
+            </p>
+          </blockquote>
+          <figcaption class="quote__by">
+            <span class="quote__rule" aria-hidden="true"></span>
+            <span>Osama Alfakhouri <span class="quote__role">&middot; Software engineer &amp; systems researcher</span></span>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="opening__footer">
+        <p class="lens-pick" data-lens-pick>
+          <span>Get to know me as <span data-lens-article>an</span></span>
+          <button class="lens-btn" type="button" data-lens-toggle>
+            <span class="lens-word" data-lens-label>Engineer</span>
+            <svg class="icon"><use href="#i-swap"/></svg>
+          </button>
+        </p>
+        <a class="scroll-cue" href="#intro" aria-label="Scroll to introduction">
+          <span class="scroll-cue__track" aria-hidden="true"></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="intro" id="intro" aria-labelledby="intro-title">
+      <div class="container intro__grid">
+        <div class="intro__text" data-stagger>
+          <p class="status" data-reveal data-for="engineer">
+            <span class="status__dot" aria-hidden="true"></span>
+            Infrastructure engineer at RelationalAI
+          </p>
+          <p class="status" data-reveal data-for="researcher">
+            <span class="status__dot" aria-hidden="true"></span>
+            M.Sc. researcher at Birzeit University
+          </p>
+          <h1 class="intro__title" id="intro-title" data-reveal>
+            <span>Osama</span>
+            <span>Alfakhouri</span>
+          </h1>
+          <p class="intro__lede" data-reveal data-for="engineer">
+            I build the platforms that help engineers ship with <em>confidence</em>, and I research how large-scale systems stay fast and reliable.
+          </p>
+          <p class="intro__lede" data-reveal data-for="researcher">
+            I research how large-scale systems stay fast, reliable, and <em>cost-aware</em>, with years of running real infrastructure behind every question I ask.
+          </p>
+          <div class="intro__actions" data-reveal>
+            <a class="btn btn--primary" href="#work" data-for="engineer">
+              See what I've built
+              <svg class="icon"><use href="#i-arrow-right"/></svg>
+            </a>
+            <a class="btn btn--primary" href="#work" data-for="researcher">
+              Explore my research
+              <svg class="icon"><use href="#i-arrow-right"/></svg>
+            </a>
+            <a class="btn" href="#contact">Get in touch</a>
+          </div>
+          <ul class="socials" data-reveal aria-label="Profiles">
+            <li><a class="icon-btn" href="https://github.com/OsamaSBCrea" aria-label="GitHub"><svg class="icon icon--fill"><use href="#i-github"/></svg></a></li>
+            <li><a class="icon-btn" href="https://www.linkedin.com/in/osama-alfakhouri/" aria-label="LinkedIn"><svg class="icon icon--fill"><use href="#i-linkedin"/></svg></a></li>
+            <li><a class="icon-btn" href="mailto:osamah.fakhouri@gmail.com" aria-label="Email"><svg class="icon"><use href="#i-mail"/></svg></a></li>
+          </ul>
+        </div>
+
+        <figure class="portrait" data-portrait>
+          <div class="portrait__stage">
+            <div class="portrait__arch" aria-hidden="true"></div>
+            <picture class="portrait__pic portrait__pic--light">
+              <source srcset="assets/img/portrait-light.avif" type="image/avif">
+              <img class="portrait__img" src="assets/img/portrait-light.png" width="900" height="900" alt="Portrait of Osama Alfakhouri" loading="lazy" decoding="async">
+            </picture>
+            <picture class="portrait__pic portrait__pic--dark">
+              <source srcset="assets/img/portrait-dark.avif" type="image/avif">
+              <img class="portrait__img" src="assets/img/portrait-dark.png" width="900" height="900" alt="Portrait of Osama Alfakhouri" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <figcaption class="portrait__chip">
+            <svg class="icon"><use href="#i-pin"/></svg>
+            Ramallah, Palestine
+            <span class="portrait__sep" aria-hidden="true"></span>
+            <time data-local-time="Asia/Hebron" title="Local time">GMT+2</time>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="container stats" aria-label="Highlights">
+      <dl class="stats__grid" data-stagger data-for="researcher">
+        <div class="stat" data-reveal>
+          <dt class="stat__label">M.Sc. GPA in Computer Engineering</dt>
+          <dd class="stat__num"><span data-count-to="3.92" data-decimals="2">3.92</span><small>/4</small></dd>
+        </div>
+        <div class="stat" data-reveal>
+          <dt class="stat__label">of my B.Sc. class, on the Dean's List every semester</dt>
+          <dd class="stat__num"><small>Top </small><span data-count-to="5">5</span><small>%</small></dd>
+        </div>
+        <div class="stat" data-reveal>
+          <dt class="stat__label">place, ACM Palestinian Collegiate Programming Contest</dt>
+          <dd class="stat__num">1<small>st</small></dd>
+        </div>
+        <div class="stat" data-reveal>
+          <dt class="stat__label">years building production systems in industry</dt>
+          <dd class="stat__num"><span data-count-to="5">5</span><small>+</small></dd>
+        </div>
+      </dl>
+      <dl class="stats__grid" data-stagger data-for="engineer">
+        <div class="stat" data-reveal>
+          <dt class="stat__label">years building and shipping production software</dt>
+          <dd class="stat__num"><span data-count-to="5">5</span><small>+</small></dd>
+        </div>
+        <div class="stat" data-reveal>
+          <dt class="stat__label">shorter CI runs across repositories</dt>
+          <dd class="stat__num">50&ndash;<span data-count-from="50" data-count-to="70">70</span><small>%</small></dd>
+        </div>
+        <div class="stat" data-reveal>
+          <dt class="stat__label">average time-to-deploy, down from 24 hours</dt>
+          <dd class="stat__num"><span data-count-from="24" data-count-to="9">9</span><small>h</small></dd>
+        </div>
+        <div class="stat" data-reveal>
+          <dt class="stat__label">services and libraries on the CI platform I lead</dt>
+          <dd class="stat__num"><span data-count-to="20">20</span><small>+</small></dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="container section" id="about" aria-labelledby="about-title">
+      <header class="section-head" data-reveal>
+        <span class="section-head__index"></span>
+        <h2 id="about-title">About</h2>
+      </header>
+      <div class="about">
+        <div class="prose" data-reveal>
+          <p data-for="engineer">I'm a software engineer on the infrastructure team at <a href="https://relational.ai">RelationalAI</a>, where I build the systems that test, release, and watch over a cloud data platform.</p>
+          <p data-for="engineer">I'm also completing an M.Sc. in Computer Engineering at <a href="https://www.birzeit.edu">Birzeit University</a>, advised by Dr. Aziz Qaroush, where I've also worked as a teaching assistant.</p>
+          <p data-for="researcher">I'm completing an M.Sc. in Computer Engineering at <a href="https://www.birzeit.edu">Birzeit University</a>, advised by Dr. Aziz Qaroush. My thesis asks how to design every stage of a video search pipeline together, so it stays accurate without its cost exploding as the library grows.</p>
+          <p data-for="researcher">My questions come from practice. On the infrastructure team at <a href="https://relational.ai">RelationalAI</a>, I've spent years building the systems that test, release, and watch over a cloud data platform, and seeing firsthand how real systems fail in ways that are hard to reproduce.</p>
+          <p>I care about building systems that people can trust. I measure before I optimize, I treat testing and observability as part of the design, and I judge a system by the experience of the people who use it, whether they are customers or other engineers.</p>
+        </div>
+        <aside class="interests" data-reveal aria-labelledby="interests-title">
+          <h3 id="interests-title">Research interests</h3>
+          <ol>
+            <li><span>01</span>Reliability, fault tolerance, and testing of distributed systems</li>
+            <li><span>02</span>Programmable networks for accelerating distributed systems</li>
+            <li><span>03</span>Cloud and serverless resource management</li>
+            <li><span>04</span>Scalable storage and vector search</li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <section class="container section" id="experience" aria-labelledby="experience-title">
+      <header class="section-head" data-reveal>
+        <span class="section-head__index"></span>
+        <h2 id="experience-title">Experience</h2>
+      </header>
+
+      <ol class="timeline" data-timeline>
+        <li class="org" data-reveal>
+          <div class="org__head">
+            <span class="org__logo" aria-hidden="true">R</span>
+            <div>
+              <h3 class="org__name"><a href="https://www.relational.ai/" target="_blank" rel="noopener">RelationalAI<svg class="icon org__arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+              <p class="org__meta">Remote &middot; <span data-start="2022-08">4 yrs 5 mos</span></p>
+            </div>
+          </div>
+          <ol class="roles">
+            <li class="role role--current">
+              <div class="role__head">
+                <h4 class="role__title">Software Engineer IV <span class="role__team">Infrastructure</span></h4>
+                <p class="role__date">Nov 2023 &ndash; Present &middot; <span data-start="2023-11">3 yrs 2 mos</span></p>
+              </div>
+              <ul class="role__points">
+                <li>Lead the CI platform behind <strong>20+ services and libraries</strong>.</li>
+                <li>Cut CI time by <strong>50&ndash;70%</strong> and time-to-deploy from <strong>24 to 9 hours</strong>.</li>
+                <li>Shape how the cloud platform is built, tested, and released.</li>
+                <li>Built an AI code-review assistant for the team's pull requests.</li>
+              </ul>
+            </li>
+            <li class="promo">
+              <span class="promo__icon" aria-hidden="true"><svg class="icon"><use href="#i-arrow-up"/></svg></span>
+              Promoted &middot; Nov 2023
+            </li>
+            <li class="role">
+              <div class="role__head">
+                <h4 class="role__title">Software Engineer III <span class="role__team">Experience</span></h4>
+                <p class="role__date">Aug 2022 &ndash; Nov 2023 &middot; <span data-start="2022-08" data-end="2023-11">1 yr 4 mos</span></p>
+              </div>
+              <ul class="role__points">
+                <li>Built features for the web console customers use to work with their data.</li>
+                <li>Worked on the web-based parser for Rel, RelationalAI's query language (<a href="https://dl.acm.org/doi/10.1145/3722212.3724450">SIGMOD '25 paper</a>), powering highlighting, autocomplete, and code navigation in the console's editor.</li>
+              </ul>
+            </li>
+          </ol>
+        </li>
+
+        <li class="org" data-reveal>
+          <div class="org__head">
+            <span class="org__logo" aria-hidden="true">B</span>
+            <div>
+              <h3 class="org__name"><a href="https://www.birzeit.edu/" target="_blank" rel="noopener">Birzeit University<svg class="icon org__arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+              <p class="org__meta">Birzeit, Palestine &middot; Part-time</p>
+            </div>
+          </div>
+          <ol class="roles">
+            <li class="role role--current">
+              <div class="role__head">
+                <h4 class="role__title">Teaching Assistant <span class="role__team">Electrical &amp; Computer Engineering</span></h4>
+                <p class="role__date">Sep 2023 &ndash; Present &middot; <span data-start="2023-09">3 yrs 4 mos</span></p>
+              </div>
+              <ul class="role__points">
+                <li>Taught the Computer Networks Lab.</li>
+                <li>Helped develop experiments for the Advanced Computer Engineering lab.</li>
+                <li>Assisted with the Natural Language Processing and Computer Interfacing courses.</li>
+              </ul>
+            </li>
+          </ol>
+        </li>
+
+        <li class="org" data-reveal>
+          <div class="org__head">
+            <span class="org__logo" aria-hidden="true">Re</span>
+            <div>
+              <h3 class="org__name"><a href="https://remo.co/" target="_blank" rel="noopener">Remo<svg class="icon org__arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+              <p class="org__meta">Virtual event platform &middot; Remote</p>
+            </div>
+          </div>
+          <ol class="roles">
+            <li class="role">
+              <div class="role__head">
+                <h4 class="role__title">Full-Stack Developer</h4>
+                <p class="role__date">Feb 2022 &ndash; Jun 2022 &middot; <span data-start="2022-02" data-end="2022-06">5 mos</span></p>
+              </div>
+              <ul class="role__points">
+                <li>Made a high-traffic virtual-events platform usable with screen readers.</li>
+              </ul>
+            </li>
+          </ol>
+        </li>
+
+        <li class="org" data-reveal>
+          <div class="org__head">
+            <span class="org__logo" aria-hidden="true">L</span>
+            <div>
+              <h3 class="org__name"><a href="https://logestechs.com/" target="_blank" rel="noopener">Logestechs<svg class="icon org__arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg><span class="sr-only"> (opens in a new tab)</span></a></h3>
+              <p class="org__meta">Delivery &amp; warehouse software &middot; Ramallah, Palestine</p>
+            </div>
+          </div>
+          <ol class="roles">
+            <li class="role">
+              <div class="role__head">
+                <h4 class="role__title">Full-Stack Developer</h4>
+                <p class="role__date">May 2021 &ndash; Feb 2022 &middot; <span data-start="2021-05" data-end="2022-02">10 mos</span></p>
+              </div>
+              <ul class="role__points">
+                <li>Built the tools that route drivers and run warehouses for a logistics platform in <strong>7 countries</strong>, moving about <strong>20,000 packages a day</strong>.</li>
+              </ul>
+            </li>
+          </ol>
+        </li>
+      </ol>
+    </section>
+
+    <section class="container section" id="work" aria-labelledby="work-title">
+      <header class="section-head" data-reveal>
+        <span class="section-head__index"></span>
+        <h2 id="work-title">Questions I've chased</h2>
+      </header>
+      <p class="section-intro" data-reveal>Every project started with a question. Open one to see where it led.</p>
+
+      <div class="filters" data-filters role="group" aria-label="Filter work">
+        <span class="filters__indicator" aria-hidden="true"></span>
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="research" aria-pressed="false">Research</button>
+        <button type="button" data-filter="engineering" aria-pressed="false">Engineering</button>
+      </div>
+
+      <div class="work-grid" data-stagger>
+        <details class="card card--featured" data-category="research" data-reveal>
+          <summary>
+            <div class="card__lead">
+              <div class="card__top">
+                <span class="card__kind">Research &middot; M.Sc. thesis</span>
+                <span class="card__toggle" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span>
+              </div>
+              <p class="card__hook">How do you find a single moment in thousands of hours of video?</p>
+              <h3 class="card__name">Multimodal video search</h3>
+            </div>
+            <div class="search-demo" aria-hidden="true" data-search-demo>
+              <div class="search-demo__bar">
+                <svg class="icon"><use href="#i-search"/></svg>
+                <span class="search-demo__field"><span data-query></span></span><span class="search-demo__caret"></span>
+              </div>
+              <div class="search-demo__reel" data-reel></div>
+              <p class="search-demo__result" data-result>
+                <span class="search-demo__dot"></span>
+                Found at <b data-time>00:00:00</b> in video <b data-video>#0</b>
+              </p>
+            </div>
+          </summary>
+          <div class="card__answer">
+            <p>My thesis, <em>Cost-Aware Co-Design of Segment-Level Multimodal Video Retrieval Pipelines</em>. Instead of tuning each stage of a video search pipeline on its own, I design them together, weighing how well it finds the right moment against what it costs to run as the library grows.</p>
+            <p class="card__foot">Birzeit University &middot; In progress</p>
+          </div>
+        </details>
+
+        <details class="card" data-category="research" data-reveal>
+          <summary>
+            <div class="card__top">
+              <span class="card__kind">Research</span>
+              <span class="card__toggle" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span>
+            </div>
+            <p class="card__hook">What if the network itself did part of the math?</p>
+            <h3 class="card__name">Smarter networks for AI training</h3>
+          </summary>
+          <div class="card__answer">
+            <p>Training AI across many machines spends a lot of time waiting on the network. I explored letting the network switches combine results on the fly, so less data has to travel.</p>
+            <p class="card__foot">Course research &middot; Birzeit University</p>
+          </div>
+        </details>
+
+        <details class="card" data-category="engineering" data-reveal>
+          <summary>
+            <div class="card__top">
+              <span class="card__kind">Engineering</span>
+              <span class="card__toggle" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span>
+            </div>
+            <p class="card__hook">What if improving CI once improved it everywhere?</p>
+            <h3 class="card__name">Test orchestration platform</h3>
+          </summary>
+          <div class="card__answer">
+            <p>A testing platform where each project only declares what it needs. Every improvement now reaches <strong>20+ services</strong> at once, and test runs got <strong>50&ndash;70%</strong> faster.</p>
+            <p>It also keeps an eye on test quality, from coverage to flaky tests, building on what I learned from an earlier test-monitoring service I built.</p>
+            <p class="card__foot">RelationalAI</p>
+          </div>
+        </details>
+
+        <details class="card" data-category="engineering" data-reveal>
+          <summary>
+            <div class="card__top">
+              <span class="card__kind">Engineering</span>
+              <span class="card__toggle" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span>
+            </div>
+            <p class="card__hook">Can a fiddly deployment become a routine command?</p>
+            <h3 class="card__name">Snowflake deployment tool</h3>
+          </summary>
+          <div class="card__answer">
+            <p>A command-line tool that helps the team deploy and manage the platform on Snowflake, without the manual steps.</p>
+            <p class="card__foot">RelationalAI</p>
+          </div>
+        </details>
+
+        <details class="card" data-category="engineering" data-reveal>
+          <summary>
+            <div class="card__top">
+              <span class="card__kind">Engineering</span>
+              <span class="card__toggle" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span>
+            </div>
+            <p class="card__hook">How do you teach an editor a language it has never seen?</p>
+            <h3 class="card__name">Rel language tooling</h3>
+          </summary>
+          <div class="card__answer">
+            <p>I worked on the web-based parser for Rel, RelationalAI's query language. It reads code as you type, powering colors, suggestions, and jump-to-definition in the editor.</p>
+            <p class="card__foot">
+              RelationalAI
+              <a href="https://dl.acm.org/doi/10.1145/3722212.3724450">About Rel: SIGMOD '25 paper <svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
+            </p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="container section" id="views" aria-labelledby="views-title">
+      <header class="section-head" data-reveal>
+        <span class="section-head__index"></span>
+        <h2 id="views-title">Views</h2>
+      </header>
+
+      <div class="views">
+        <aside class="views__intro" data-reveal>
+          <p class="views__lede">Intellectual production and AI</p>
+          <p class="views__note">These views reflect my perspective on how AI impacts all aspects of intellectual work. I expect to revise them as the tools, and my thinking, change.</p>
+          <dl class="views__meta">
+            <div><dt>Version</dt><dd>0.1 
+              <!-- <span class="badge badge--live" hidden>Draft</span> -->
+            </dd></div>
+            <div><dt>Last revised</dt><dd><time datetime="2026-12">Dec 2026</time></dd></div>
+          </dl>
+        </aside>
+
+        <article class="paper" data-reveal aria-labelledby="paper-title">
+          <header class="paper__head">
+            <h3 class="paper__title" id="paper-title">On Thinking, Making, and Machines</h3>
+            <p class="paper__author">Osama Alfakhouri</p>
+          </header>
+
+          <div class="paper__abstract">
+            <p>How AI is shaping our learning, work, and creative processes has become an inevitable part of our daily conversations. The boundary between what we should do ourselves and what we should delegate is constantly fading. Yet I believe that true understanding is still crucial, and it is the foundation upon which meaningful intellectual work is built.</p>
+          </div>
+
+          <ol class="paper__points">
+            <li>
+              <h4>Thinking is the work.</h4>
+              <p>That's becoming a famous phrase: "Don't outsource your thinking." I believe that's too abstract, as thinking is a <em>spectrum</em>, especially in creative and intellectual work; it's hard to say where that line is, even harder when AI models are rapidly advancing. What matters most is <em>reflection</em>: the ability to step back, evaluate our own thoughts critically, and lead our thinking with intention. Falling into the trap of blind rubber-stamping erodes our capacity for genuine understanding and ultimately diminishes the value of our work.</p>
+            </li>
+            <li>
+              <h4>AI as a collaborator.</h4>
+              <p>I use AI to explore options, iterate quickly, and question design assumptions (well, who doesn't?). However, I'm careful when putting my name on AI-generated content; the rule is: if I can explain and defend it without AI, I'm good to go. Also, I respect that other people will spend time reading my work, so I must read it first and make sure it's worth their time.</p>
+            </li>
+            <li>
+              <h4>AI as a teacher.</h4>
+              <p>I find it most fulfilling when AI helps me uncover gaps in my understanding. We live in exciting times, and the opportunity to have a customized learning experience at our fingertips is unprecedented.</p>
+            </li>
+          </ol>
+
+          <blockquote class="paper__pull">
+            <p>Lead the machine. Use it to go further. Then read, and reflect.</p>
+          </blockquote>
+
+          <ol class="paper__points" start="4">
+            <li>
+              <h4>Credit honestly.</h4>
+              <p>When AI shapes a piece of work in a meaningful way, I say so.<sup><a href="#views-note-1" id="views-ref-1" aria-label="Footnote 1">1</a></sup> Disclosure costs very little, and it protects the trust that intellectual work depends on.</p>
+            </li>
+            <li>
+              <h4>Keep the hard parts.</h4>
+              <p>Learning lives in the struggle. I still do some things the slow way on purpose, so my judgment stays sharp enough to direct the fast way.</p>
+            </li>
+          </ol>
+
+          <footer class="paper__foot">
+            <p id="views-note-1"><sup>1</sup> For example, this website was designed and built in collaboration with an AI assistant, with every change directed and reviewed by me. <a href="#views-ref-1" aria-label="Back to text">&#8617;</a></p>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <section class="container section" id="education" aria-labelledby="education-title">
+      <header class="section-head" data-reveal>
+        <span class="section-head__index"></span>
+        <h2 id="education-title">Education</h2>
+      </header>
+
+      <div class="edu-grid" data-stagger>
+        <article class="edu" data-reveal>
+          <div class="edu__top">
+            <span>2024 &ndash; 2027</span>
+            <span class="badge badge--live">Expected Spring 2027</span>
+          </div>
+          <div>
+            <h3 class="edu__degree">M.Sc. in Computer Engineering</h3>
+            <p class="edu__school">Birzeit University</p>
+          </div>
+          <div class="meter" style="--value:0.98" data-for="researcher">
+            <div class="meter__head"><span>GPA</span><span><b>3.92</b> / 4.00</span></div>
+            <div class="meter__track"><span class="meter__fill"></span></div>
+          </div>
+          <p class="edu__note">Thesis: <em>Cost-Aware Co-Design of Segment-Level Multimodal Video Retrieval Pipelines</em>. Advisor: Dr. Aziz Qaroush.</p>
+        </article>
+
+        <article class="edu" data-reveal>
+          <div class="edu__top">
+            <span>2015 &ndash; 2022</span>
+            <span class="badge" data-for="researcher">Top 5% of class</span>
+          </div>
+          <div>
+            <h3 class="edu__degree">B.Sc. in Computer Systems Engineering</h3>
+            <p class="edu__school">Birzeit University</p>
+          </div>
+          <div class="meter" style="--value:0.922" data-for="researcher">
+            <div class="meter__head"><span>GPA</span><span><b>92.2</b>%</span></div>
+            <div class="meter__track"><span class="meter__fill"></span></div>
+          </div>
+          <div class="pips-block" data-for="researcher">
+            <div class="meter__head"><span>Dean's List</span><span><b>9</b> / 9 semesters</span></div>
+            <div class="pips" aria-hidden="true">
+              <span style="--i:0"></span><span style="--i:1"></span><span style="--i:2"></span><span style="--i:3"></span><span style="--i:4"></span><span style="--i:5"></span><span style="--i:6"></span><span style="--i:7"></span><span style="--i:8"></span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="container section" id="honors" aria-labelledby="honors-title" data-for="researcher">
+      <header class="section-head" data-reveal>
+        <span class="section-head__index"></span>
+        <h2 id="honors-title">Honors</h2>
+      </header>
+
+      <ul class="honors" data-stagger>
+        <li class="honor" data-reveal>
+          <span class="rank rank--gold">1st</span>
+          <div>
+            <h3>ACM Palestinian Collegiate Programming Contest</h3>
+            <p>PCPC &middot; also 4th place in 2017</p>
+          </div>
+          <span class="honor__year">2018</span>
+        </li>
+        <li class="honor" data-reveal>
+          <span class="rank rank--silver">2nd</span>
+          <div>
+            <h3>IEEEXtreme 24-hour Programming Competition</h3>
+            <p>Ranked in Palestine &middot; also 3rd place in 2017</p>
+          </div>
+          <span class="honor__year">2018</span>
+        </li>
+        <li class="honor" data-reveal>
+          <span class="rank rank--accent">Q</span>
+          <div>
+            <h3>ACM Arab Collegiate Programming Contest</h3>
+            <p>ACPC &middot; qualified to represent Palestine at the regional contest</p>
+          </div>
+          <span class="honor__year">2018</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="container section" id="toolbox" aria-labelledby="toolbox-title">
+      <header class="section-head" data-reveal>
+        <span class="section-head__index"></span>
+        <h2 id="toolbox-title">Toolbox</h2>
+      </header>
+
+      <dl class="toolbox" data-stagger>
+        <div class="toolbox__row" data-reveal>
+          <dt>Languages</dt>
+          <dd><ul class="tags"><li>Go</li><li>Python</li><li>TypeScript</li><li>JavaScript</li><li>SQL</li><li>HCL</li><li>Java</li><li>C</li></ul></dd>
+        </div>
+        <div class="toolbox__row" data-reveal>
+          <dt>Cloud &amp; infrastructure</dt>
+          <dd><ul class="tags"><li>AWS</li><li>Azure</li><li>Snowflake</li><li>Terraform</li><li>Kubernetes</li><li>Docker</li><li>Nix</li></ul></dd>
+        </div>
+        <div class="toolbox__row" data-reveal>
+          <dt>CI/CD &amp; reliability</dt>
+          <dd><ul class="tags"><li>GitHub Actions</li><li>Test orchestration</li><li>Release engineering</li><li>OpenTelemetry</li><li>Datadog</li><li>Observe</li></ul></dd>
+        </div>
+        <div class="toolbox__row" data-reveal>
+          <dt>Networking &amp; systems</dt>
+          <dd><ul class="tags"><li>SDN</li><li>P4</li><li>Mininet</li><li>Linux</li></ul></dd>
+        </div>
+        <div class="toolbox__row" data-reveal>
+          <dt>Frontend</dt>
+          <dd><ul class="tags"><li>React</li><li>Angular</li><li>Node.js</li><li>CodeMirror</li></ul></dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="container section" id="contact" aria-labelledby="contact-title">
+      <div class="contact" data-reveal>
+        <p class="contact__kicker"><span></span> Contact</p>
+        <h2 class="contact__title" id="contact-title">Let's build something <em>reliable</em>.</h2>
+        <p class="contact__text" data-for="engineer">I'm always happy to talk about developer platforms, infrastructure, and reliable systems. Email is the fastest way to reach me.</p>
+        <p class="contact__text" data-for="researcher">I'm always happy to talk about distributed systems, AI, and reliability research, and about exploring new questions together. Email is the fastest way to reach me.</p>
+        <div class="contact__actions">
+          <button class="email-copy" type="button" data-copy="osamah.fakhouri@gmail.com" aria-label="Copy email address">
+            <span>osamah.fakhouri@gmail.com</span>
+            <span class="email-copy__icon" aria-hidden="true">
+              <svg class="icon email-copy__copy"><use href="#i-copy"/></svg>
+              <svg class="icon email-copy__check"><use href="#i-check"/></svg>
+            </span>
+          </button>
+          <a class="btn btn--primary" href="mailto:osamah.fakhouri@gmail.com">
+            <svg class="icon"><use href="#i-mail"/></svg>
+            Send an email
+          </a>
+        </div>
+        <ul class="socials socials--center" aria-label="Profiles">
+          <li><a class="icon-btn" href="https://github.com/OsamaSBCrea" aria-label="GitHub"><svg class="icon icon--fill"><use href="#i-github"/></svg></a></li>
+          <li><a class="icon-btn" href="https://www.linkedin.com/in/osama-alfakhouri/" aria-label="LinkedIn"><svg class="icon icon--fill"><use href="#i-linkedin"/></svg></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>&copy; 2026 Osama Alfakhouri</p>
+    <a class="footer__top" href="#top">Back to top <svg class="icon"><use href="#i-arrow-up"/></svg></a>
+  </footer>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+</body>
+</html>

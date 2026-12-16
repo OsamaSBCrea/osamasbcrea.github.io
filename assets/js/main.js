@@ -197,20 +197,6 @@ function setupDurations() {
   }
 }
 
-function setupHeroLight() {
-  if (!window.matchMedia("(hover: hover)").matches) return;
-  const hero = document.querySelector("[data-hero]");
-  hero.addEventListener("pointermove", (event) => {
-    const box = hero.getBoundingClientRect();
-    hero.style.setProperty("--fx", `${event.clientX - box.left}px`);
-    hero.style.setProperty("--fy", `${event.clientY - box.top}px`);
-  });
-  hero.addEventListener("pointerleave", () => {
-    hero.style.removeProperty("--fx");
-    hero.style.removeProperty("--fy");
-  });
-}
-
 const DEMO_SEARCHES = [
   { text: "a dog catching a frisbee at sunset", frame: 23, time: "01:42:17", video: "#3,481" },
   { text: "someone sketching a diagram on a whiteboard", frame: 7, time: "00:12:05", video: "#812" },
@@ -271,16 +257,6 @@ function setupSearchDemo() {
       await sleep(3000);
     }
   })();
-}
-
-function setupCardSpotlight() {
-  for (const card of document.querySelectorAll(".card")) {
-    card.addEventListener("pointermove", (event) => {
-      const box = card.getBoundingClientRect();
-      card.style.setProperty("--mx", `${event.clientX - box.left}px`);
-      card.style.setProperty("--my", `${event.clientY - box.top}px`);
-    });
-  }
 }
 
 function setupWorkFilter() {
@@ -472,9 +448,7 @@ setupActiveNavLink();
 setupReveal();
 setupCounters();
 setupDurations();
-setupHeroLight();
 setupSearchDemo();
-setupCardSpotlight();
 setupWorkFilter();
 setupCopyEmail();
 setupPanels();

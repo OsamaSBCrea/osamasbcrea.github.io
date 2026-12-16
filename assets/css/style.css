@@ -76,10 +76,8 @@
 :root[data-theme="light"] { color-scheme: light; }
 :root[data-theme="dark"] { color-scheme: dark; }
 
-/* Registered so the hero spotlight and the portrait's entrance can animate and ease. */
+/* Registered so the hero glow's fade-in and the portrait's entrance can animate and ease. */
 @property --spot { syntax: "<length>"; inherits: true; initial-value: 0px; }
-@property --fx { syntax: "<length-percentage>"; inherits: true; initial-value: 70%; }
-@property --fy { syntax: "<length-percentage>"; inherits: true; initial-value: 40%; }
 @property --rise { syntax: "<number>"; inherits: true; initial-value: 1; }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -315,7 +313,6 @@ html:not(.js) .theme-toggle { display: none; }
   position: relative;
   isolation: isolate;
   padding-block: clamp(1rem, 3svh, 3rem) clamp(1rem, 3svh, 2rem);
-  transition: --fx 0.6s var(--ease-out), --fy 0.6s var(--ease-out);
 }
 .hero::before,
 .hero__light {
@@ -396,7 +393,7 @@ html:not(.js) .theme-toggle { display: none; }
   flex-wrap: wrap;
   align-items: center;
   gap: 0.5rem 0.75rem;
-  margin-bottom: 0.75rem;
+  margin-bottom: 1.5rem;
   color: var(--text-2);
   font-size: 1.05rem;
 }
@@ -936,7 +933,7 @@ html:not(.js) .filters { display: none; }
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: radial-gradient(26rem circle at var(--mx, 50%) var(--my, -30%), var(--accent-soft), transparent 45%);
+  background: radial-gradient(26rem circle at 50% -30%, var(--accent-soft), transparent 45%);
   opacity: 0;
   transition: opacity 0.35s;
 }

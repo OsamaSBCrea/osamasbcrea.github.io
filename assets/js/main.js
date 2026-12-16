@@ -67,9 +67,11 @@ function setupThemeToggle() {
 
 function setupScrollEffects() {
   const nav = document.querySelector("[data-nav]");
-  const portrait = document.querySelector("[data-portrait]");
   const timeline = document.querySelector("[data-timeline]");
-  const roles = [...timeline.querySelectorAll(".role")];
+  const milestones = [...timeline.querySelectorAll(".milestone")].map((milestone) => ({
+    milestone,
+    node: milestone.querySelector(".milestone__node"),
+  }));
   let frameQueued = false;
 
   function update() {
@@ -78,18 +80,13 @@ function setupScrollEffects() {
     root.style.setProperty("--scroll", scrollable > 0 ? (scrollY / scrollable).toFixed(4) : "0");
     nav.classList.toggle("is-scrolled", scrollY > 8);
 
-    if (!reducedMotion.matches) {
-      const photo = portrait.getBoundingClientRect();
-      const rise = clamp01((innerHeight - photo.top) / (photo.height * 0.85));
-      portrait.style.setProperty("--rise", rise.toFixed(3));
-    }
-
     const readingLine = innerHeight * 0.6;
     const box = timeline.getBoundingClientRect();
     const progress = clamp01((readingLine - box.top) / box.height);
     timeline.style.setProperty("--progress", progress.toFixed(4));
-    for (const role of roles) {
-      role.classList.toggle("is-passed", role.getBoundingClientRect().top + 24 < readingLine);
+    for (const { milestone, node } of milestones) {
+      const box = node.getBoundingClientRect();
+      milestone.classList.toggle("is-passed", box.top + box.height / 2 < readingLine);
     }
   }
 
@@ -200,45 +197,18 @@ function setupDurations() {
   }
 }
 
-function setupLocalTime() {
-  const element = document.querySelector("[data-local-time]");
-  const timeZone = element.dataset.localTime;
-  const clock = new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", timeZone });
-  const offset = new Intl.DateTimeFormat("en-US", { timeZone, timeZoneName: "shortOffset" });
-  const tick = () => {
-    const now = new Date();
-    const zoneName = offset.formatToParts(now).find((part) => part.type === "timeZoneName").value;
-    element.textContent = clock.format(now);
-    element.title = `Local time (${zoneName})`;
-  };
-  tick();
-  setInterval(tick, 15_000);
-}
-
-function setupOpeningLight() {
-  const opening = document.querySelector("[data-opening]");
-  const overlap = opening.querySelector("[data-venn-center]");
-
-  function aimLight(x, y) {
-    const box = opening.getBoundingClientRect();
-    opening.style.setProperty("--fx", `${x - box.left}px`);
-    opening.style.setProperty("--fy", `${y - box.top}px`);
-  }
-  function restOnOverlap() {
-    if (overlap.getClientRects().length === 0) {
-      opening.style.removeProperty("--fx");
-      opening.style.removeProperty("--fy");
-      return;
-    }
-    const dot = overlap.getBoundingClientRect();
-    aimLight(dot.left + dot.width / 2, dot.top + dot.height / 2);
-  }
-
-  restOnOverlap();
-  addEventListener("resize", restOnOverlap);
+function setupHeroLight() {
   if (!window.matchMedia("(hover: hover)").matches) return;
-  opening.addEventListener("pointermove", (event) => aimLight(event.clientX, event.clientY));
-  opening.addEventListener("pointerleave", restOnOverlap);
+  const hero = document.querySelector("[data-hero]");
+  hero.addEventListener("pointermove", (event) => {
+    const box = hero.getBoundingClientRect();
+    hero.style.setProperty("--fx", `${event.clientX - box.left}px`);
+    hero.style.setProperty("--fy", `${event.clientY - box.top}px`);
+  });
+  hero.addEventListener("pointerleave", () => {
+    hero.style.removeProperty("--fx");
+    hero.style.removeProperty("--fy");
+  });
 }
 
 const DEMO_SEARCHES = [
@@ -349,6 +319,26 @@ function setupWorkFilter() {
   document.fonts.ready.then(moveIndicator);
 }
 
+function setupPanels() {
+  for (const trigger of document.querySelectorAll("[data-panel]")) {
+    const panel = document.getElementById(trigger.dataset.panel);
+    trigger.addEventListener("click", () => panel.showModal());
+  }
+  for (const panel of document.querySelectorAll(".panel")) {
+    // The panel has no padding of its own, so a click that targets it directly landed on the backdrop.
+    panel.addEventListener("click", (event) => {
+      if (event.target === panel) panel.close();
+    });
+  }
+}
+
+const WORDS_PER_MINUTE = 230;
+
+function setupReadingTime() {
+  const words = document.querySelector("#panel-essay .paper").textContent.trim().split(/\s+/).length;
+  document.querySelector("[data-reading-time]").textContent = `${Math.max(1, Math.round(words / WORDS_PER_MINUTE))} min`;
+}
+
 const TOAST_MS = 2000;
 let toastTimer;
 
@@ -382,12 +372,12 @@ const LENSES = {
   engineer: {
     label: "Engineer",
     article: "an",
-    sectionOrder: ["about", "experience", "work", "views", "education", "honors", "toolbox", "contact"],
+    sectionOrder: ["about", "timeline", "work", "honors", "toolbox", "views", "contact"],
   },
   researcher: {
     label: "Researcher",
     article: "a",
-    sectionOrder: ["about", "work", "views", "education", "experience", "honors", "toolbox", "contact"],
+    sectionOrder: ["about", "timeline", "work", "honors", "toolbox", "views", "contact"],
   },
 };
 const LENS_IDS = Object.keys(LENSES);
@@ -482,9 +472,10 @@ setupActiveNavLink();
 setupReveal();
 setupCounters();
 setupDurations();
-setupLocalTime();
-setupOpeningLight();
+setupHeroLight();
 setupSearchDemo();
 setupCardSpotlight();
 setupWorkFilter();
 setupCopyEmail();
+setupPanels();
+setupReadingTime();

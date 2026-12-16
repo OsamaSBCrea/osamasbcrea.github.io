@@ -372,12 +372,12 @@ const LENSES = {
   engineer: {
     label: "Engineer",
     article: "an",
-    sectionOrder: ["about", "timeline", "work", "honors", "toolbox", "views", "contact"],
+    sectionOrder: ["timeline", "work", "honors", "toolbox", "views", "contact"],
   },
   researcher: {
     label: "Researcher",
     article: "a",
-    sectionOrder: ["about", "timeline", "work", "honors", "toolbox", "views", "contact"],
+    sectionOrder: ["timeline", "work", "honors", "toolbox", "views", "contact"],
   },
 };
 const LENS_IDS = Object.keys(LENSES);

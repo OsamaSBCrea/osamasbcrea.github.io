@@ -91,7 +91,6 @@
         <svg class="icon"><use href="#i-swap"/></svg>
       </button>
       <nav class="nav__links" aria-label="Sections">
-        <a href="#about">About</a>
         <a href="#timeline">Timeline</a>
         <a href="#work">Work</a>
         <a href="#honors" data-for="researcher">Honors</a>
@@ -122,6 +121,8 @@
             <span>Osama</span>
             <span>Alfakhouri</span>
           </h1>
+          <p class="hero__about" data-reveal data-for="engineer">I build the systems that test, release, and watch over a cloud data platform. I measure before I optimize, treat testing and observability as part of the design, and judge a system by the experience of the people who use it.</p>
+          <p class="hero__about" data-reveal data-for="researcher">My thesis asks how to design every stage of a video search pipeline together, so it stays accurate without its cost exploding as the library grows. My questions come from practice: years of running real infrastructure showed me how systems fail in ways that are hard to reproduce.</p>
           <dl class="facts" data-reveal>
             <div class="facts__row">
               <dt>Work</dt>
@@ -130,6 +131,10 @@
             <div class="facts__row facts__row--study">
               <dt>Study</dt>
               <dd>M.Sc. in Computer Engineering &middot; <a href="https://www.birzeit.edu/">Birzeit University</a> <span class="facts__when">expected Spring 2027</span></dd>
+            </div>
+            <div class="facts__row">
+              <dt>Focus</dt>
+              <dd>Reliable distributed systems, programmable networks, cloud resource management, and vector search</dd>
             </div>
           </dl>
           <div class="hero__actions" data-reveal>
@@ -204,29 +209,6 @@
           <dd class="stat__num"><span data-count-to="20">20</span><small>+</small></dd>
         </div>
       </dl>
-    </section>
-
-    <section class="container section" id="about" aria-labelledby="about-title">
-      <header class="section-head" data-reveal>
-        <span class="section-head__index"></span>
-        <h2 id="about-title">About</h2>
-      </header>
-      <div class="about">
-        <div class="prose" data-reveal>
-          <p data-for="engineer">On the infrastructure team at <a href="https://relational.ai">RelationalAI</a>, I build the systems that test, release, and watch over a cloud data platform. In parallel, I'm completing an M.Sc. in Computer Engineering at <a href="https://www.birzeit.edu">Birzeit University</a>, advised by Dr. Aziz Qaroush.</p>
-          <p data-for="researcher">My thesis at <a href="https://www.birzeit.edu">Birzeit University</a>, advised by Dr. Aziz Qaroush, asks how to design every stage of a video search pipeline together, so it stays accurate without its cost exploding as the library grows. My questions come from practice: years on the infrastructure team at <a href="https://relational.ai">RelationalAI</a> showed me how real systems fail in ways that are hard to reproduce.</p>
-          <p>I care about building systems that people can trust. I measure before I optimize, I treat testing and observability as part of the design, and I judge a system by the experience of the people who use it.</p>
-        </div>
-        <aside class="interests" data-reveal aria-labelledby="interests-title">
-          <h3 id="interests-title">Research interests</h3>
-          <ol>
-            <li><span>01</span>Reliability, fault tolerance, and testing of distributed systems</li>
-            <li><span>02</span>Programmable networks for accelerating distributed systems</li>
-            <li><span>03</span>Cloud and serverless resource management</li>
-            <li><span>04</span>Scalable storage and vector search</li>
-          </ol>
-        </aside>
-      </div>
     </section>
 
     <section class="container section" id="timeline" aria-labelledby="timeline-title">
